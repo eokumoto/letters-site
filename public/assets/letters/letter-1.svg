@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200">
+  <rect width="900" height="1200" fill="#fff4df"/>
+  <rect x="40" y="40" width="820" height="1120" rx="18" fill="none" stroke="#d7bd98" stroke-width="3"/>
+  <text x="120" y="180" font-family="Georgia" font-size="48" fill="#3a2c22">Hey you,</text>
+  <text x="120" y="280" font-family="Georgia" font-size="38" fill="#3a2c22">replace this with your</text>
+  <text x="120" y="335" font-family="Georgia" font-size="38" fill="#3a2c22">handwritten letter PNG</text>
+  <text x="120" y="390" font-family="Georgia" font-size="38" fill="#3a2c22">or PDF screenshot.</text>
+  <text x="405" y="620" font-family="Georgia" font-size="54" fill="#b66a5c">♡</text>
+  <text x="335" y="760" font-family="Georgia" font-size="90">🦉</text>
+  <path d="M250 860 C360 820, 540 820, 650 860" fill="none" stroke="#5d7143" stroke-width="8" stroke-linecap="round"/>
+</svg>
