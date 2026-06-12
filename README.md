@@ -1,4 +1,4 @@
-# Friend Letter Site MVP
+# MVP
 
 React + Vite version of the secret letter website.
 
